@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portifólio do Fernando Correia Dias - Product Designer">
+    <title>Fernando Correia Dias - Portfólio</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <main class="conteudo">
+
+        <section class="conteudo-principal">
+            <div class="container-imagem-nome-cargo">
+                <div class="imagem-fernando">
+                    <img class="minha-foto" src="Ellipse 1.jpg" alt="Foto do Fernando Correia Dias">
+                </div>
+                <div class="nome-fernando">
+                    <h1 class="nome">Fernando Correia Dias</h1>
+                </div>
+                <h2 class="cargo">Estagiário em <strong>Product Design.</strong></h2>
+            </div>
+
+            <div class="minha-descricao">
+                <p class="descricao">Em busca de uma primeira oportunidade na área, para aprender e me desenvolver no mercado de trabalho, e aplicar meus conhecimentos.</p>
+            </div>
+
+            <div class="links">
+                <a class="link-item" href="#" target="_blank" rel="noopener">
+                    Currículo
+                    <img class="vetor" src="Vector.svg" alt="">
+                </a>
+                <a class="link-item" href="#" target="_blank" rel="noopener">
+                    LinkedIn
+                    <img class="vetor" src="Vector.svg" alt="">
+                </a>
+                <a class="link-item" href="mailto:seuemail@exemplo.com">
+                    Email
+                    <img class="vetor" src="Vector.svg" alt="">
+                </a>
+            </div>
+        </section>
+
+        <section class="sessao-projetos">
+            <h3 class="projetos-titulo">Projetos</h3>
+
+            <div class="lista-projetos">
+                <article class="projeto">
+                    <button type="button" class="imagem-projeto abrir-projeto" data-projeto="conteudo-projeto-1">
+                        <img class="thumbnail" src="thumbnail project.avif" alt="Foto do Projeto 1">
+                    </button>
+                    <div class="titulo-descricao">
+                        <p class="titulo-projeto">Título do Projeto</p>
+                        <p class="descricao-projeto">Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto</p>
+                    </div>
+                </article>
+
+                <article class="projeto">
+                    <button type="button" class="imagem-projeto abrir-projeto" data-projeto="conteudo-projeto-2">
+                        <img class="thumbnail" src="thumbnail project.avif" alt="Foto do Projeto 2">
+                    </button>
+                    <div class="titulo-descricao">
+                        <p class="titulo-projeto">Título do Projeto</p>
+                        <p class="descricao-projeto">Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="sessao-links-contato">
+            <a class="link-item link-item--stacked" href="#" target="_blank" rel="noopener">
+                Currículo
+                <img class="vetor" src="Vector.svg" alt="">
+            </a>
+            <a class="link-item link-item--stacked" href="#" target="_blank" rel="noopener">
+                LinkedIn
+                <img class="vetor" src="Vector.svg" alt="">
+            </a>
+            <a class="link-item link-item--stacked" href="mailto:seuemail@exemplo.com">
+                Email
+                <img class="vetor" src="Vector.svg" alt="">
+            </a>
+        </section>
+
+        <footer class="rodape">
+            <p class="copyright">Fernando Correia Dias.</p>
+        </footer>
+
+    </main>
+
+    <!-- Pop-up de projeto (bottom sheet) -->
+    <div class="overlay" id="overlay">
+        <div class="modal-projeto" id="modalProjeto" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+            <button type="button" class="botao-fechar" id="fecharModal" aria-label="Fechar"></button>
+            <div class="modal-conteudo" id="modalConteudo">
+                <!-- o conteúdo de cada projeto é injetado aqui via JS, a partir dos <template> abaixo -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Conteúdo de cada projeto: edite o texto/imagem aqui, um <template> por projeto -->
+    <template id="conteudo-projeto-1">
+        <h2 class="modal-titulo">Título do projeto</h2>
+        <p class="modal-descricao-breve">Breve descrição do projeto</p>
+        <img class="modal-thumbnail" src="thumbnail project.avif" alt="Imagem do Projeto 1">
+        <p class="modal-texto">Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto</p>
+        <p class="modal-texto">Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto</p>
+        <p class="modal-texto">Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto</p>
+    </template>
+
+    <template id="conteudo-projeto-2">
+        <h2 class="modal-titulo">Título do projeto</h2>
+        <p class="modal-descricao-breve">Breve descrição do projeto</p>
+        <img class="modal-thumbnail" src="thumbnail project.avif" alt="Imagem do Projeto 2">
+        <p class="modal-texto">Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto</p>
+        <p class="modal-texto">Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto</p>
+        <p class="modal-texto">Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto Descrição do projeto</p>
+    </template>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
